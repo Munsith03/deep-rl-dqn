@@ -1,0 +1,25 @@
+ENV_ID = "CartPole-v1"
+USE_DOUBLE_DQN = True
+
+
+
+
+GAMMA = 0.99
+LR = 1e-4
+
+BATCH_SIZE = 64
+REPLAY_SIZE = 100_000
+WARMUP_STEPS = 2_000
+
+EPS_START = 1.0
+EPS_END = 0.02
+EPS_DECAY_STEPS = 10_000
+EPS_END = 0.01
+  # slower decay
+
+TARGET_UPDATE_EVERY = 500  # update more often
+
+MAX_EPISODES = 800         # train longer
+MAX_STEPS_PER_EPISODE = 500
+
+SEED = 42
